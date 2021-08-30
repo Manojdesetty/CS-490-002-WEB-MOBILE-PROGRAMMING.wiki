@@ -2,15 +2,15 @@ Welcome to the CS-490-002-WEB-MOBILE-PROGRAMMING WIKI!
 
 **ICP-1**
  Installation of Github Desktop and Webstorm IDE.
-****
+
 **Installations**
-****
+
 
 **1. Webstrom IDE**
 
- ###step 1:### Create Jetbrains student account using school email.
+ step 1:Create Jetbrains student account using school email.
 
-###step 2:### Install <a href="">Webstorm IDE</a> into the local machine.
+ step 2: Install <a href="">Webstorm IDE</a> into the local machine.
 ![webstorm installed](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-27%20at%204.25.38%20PM.png)
 
 **2. Github Account**
