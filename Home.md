@@ -27,7 +27,7 @@ Create Github account and Log into Github account and create a repository.
 ![Creating two folders](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-30%20at%2012.17.19%20PM.png)
 
 
-** 4.Clone this repository to the local machine.**
+**4.Clone this repository to the local machine.**
 
 
 In Fall21-web directory, create two more folders named Source and Documentation.
@@ -43,6 +43,7 @@ Then add required **screenshots of the ICPs** to Documentation and sync it to re
 
 ![adding index file](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-27%20at%205.27.07%20PM.png)
 **HERE IS THE HTML PAGE**
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-30%20at%2012.22.56%20PM.png)
 
 
 **6.Create a branch for the repository name it as First Branch and make the required changes and then make a pull request.**
