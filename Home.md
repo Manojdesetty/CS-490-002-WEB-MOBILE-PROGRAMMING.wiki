@@ -1,12 +1,5 @@
 Welcome to the CS-490-002-WEB-MOBILE-PROGRAMMING wiki!
 
-# ICP1 : Installations of github and webstorm
-##step 1: created student account through JetBrains and installed webstorm. 
-##step 2: As i already have github account , i created a repository and cloned it to local machine .
-##step 3: Created 2 directories in local github called Fall 21 web and Fall 21 mobile.
-###step 4:
-
-
 **ICP-1**
  Installation of Github Desktop and Webstorm IDE.
 ****
@@ -26,32 +19,30 @@ Welcome to the CS-490-002-WEB-MOBILE-PROGRAMMING wiki!
 Install Github Desktop to the local machine.
 
 Create Github account and Log into Github account and create a repository.
-
-<img src="https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/Creation_of_repository.png"/>
-
+![new repository](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-26%20at%2010.55.15%20PM.png)
 
 
-Create two folders in Github main repository a.Fall21-Mobile b.Fall21-Web
 
-<img src="https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/2%20folders.png"/>
+**3.Create two folders in Github main repository a.Fall21-Mobile b.Fall21-Web**
+
+![Creating two folders](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-30%20at%2012.17.19%20PM.png)
 
 
-Clone this repository to the local machine.
+** 4.Clone this repository to the local machine.**
 
 
 In Fall21-web directory, create two more folders named Source and Documentation.
 
-![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/Folders.png)
+![creating two folders in fall web](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-30%20at%2012.19.33%20PM.png)
 
 
-Add required **screenshots of the ICPs** to Documentation and sync it to remote repository.
+Then add required **screenshots of the ICPs** to Documentation and sync it to remote repository.
+![adding screenshots](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-30%20at%2012.20.58%20PM.png)
 
-![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/Documentation.png)
 
+**5.Create an **HTML file named index.html** in Source folder and write basic HTML code in webstorm IDE and save it.** 
 
-Create an **HTML file named index.html** in Source folder and write basic HTML code in webstorm IDE and save to in index.html. 
-
-<img src="https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/Code_SS.png">
+![adding index file](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-27%20at%205.27.07%20PM.png)
 
 
 **3. Create a branch for repository name it as First Branch and make the required changes and then make pull request.**
