@@ -1,9 +1,8 @@
-Welcome to the CS-490-002-WEB-MOBILE-PROGRAMMING wiki!
+Welcome to the CS-490-002-WEB-MOBILE-PROGRAMMING WIKI!
 
 **ICP-1**
  Installation of Github Desktop and Webstorm IDE.
 ****
-
 **Installations**
 ****
 
@@ -43,37 +42,27 @@ Then add required **screenshots of the ICPs** to Documentation and sync it to re
 **5.Create an **HTML file named index.html** in Source folder and write basic HTML code in webstorm IDE and save it.** 
 
 ![adding index file](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-27%20at%205.27.07%20PM.png)
+**HERE IS THE HTML PAGE**
 
 
-**3. Create a branch for repository name it as First Branch and make the required changes and then make pull request.**
+**6.Create a branch for the repository name it as First Branch and make the required changes and then make a pull request.**
 
-<img src="https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/Branch%20.png">
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-30%20at%2012.24.08%20PM.png)
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-30%20at%2012.26.41%20PM.png)
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-30%20at%2012.29.14%20PM.png)
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-30%20at%2012.27.01%20PM.png)
 
-![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/Pull%20Request.png)
-
-![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/Merege%20pull%20request.png)
-
-
-**4. Create an issue on repository and submit the issue.**
-
-<img src="https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/Issue.png">
+**7.Here we need to create an issue on repository and submit the issue.**
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-30%20at%2012.28.31%20PM.png)
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-30%20at%2012.29.14%20PM.png)
 
 
-![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/issue%20submited.png)
+**8.Now sync the local repositories to the remote repository.
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-30%20at%204.05.17%20PM.png)
 
 
-Now sync the local repositories to the remote repository.
-
-![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/remote.png)
-
-![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/github%20desktop%20.png)
-
-
-**5. Fork a repository by clicking on fork icon and that will be added to our account.**
-
-<img src="https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/angula.png">
-
-![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/fork.png)
+**9.At last Fork a repository by clicking on fork icon and that will be added to our account.**
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP1/Documentation/Screen%20Shot%202021-08-30%20at%204.10.16%20PM.png)
 
 
 
