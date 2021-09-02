@@ -9,7 +9,11 @@ This ICP is about HTML, CSS and is divided into 3 tasks.
 
 **Screenshots for Task1**
 _Code snippet_
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Documentation/first.png)
+
 _Web page_
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Documentation/second.png)
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Documentation/Third.png)
 **code link :**
 
 **TASK2 :CSS**
@@ -17,8 +21,10 @@ _Web page_
 * Then, added some Recent tabs below the search bar.
 **Screenshots for Task2**
 _Code_snippet_
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Documentation/fourth.png)
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Documentation/fifth.png)
 _Result_
-
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Documentation/sixth.png)
 **Code Link:**
 
 
@@ -28,4 +34,6 @@ _Result_
 * In this task we need use both Html div and span , CSS elements to form a grid having 70X70 size and centre aligned .
 **screenshots for task3**
 _code snippet_
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Documentation/seventh.png)
 _Result_
+![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Documentation/Eigth.png)
