@@ -20,6 +20,13 @@ _Web page_
 ![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Documentation/Third.png)
 
 **code link :**
+HTML : 
+* [HTML ](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Source/Task1%20/index.html)
+* [HTML](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Source/Task1%20/forms.html)
+* [HTML](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Source/Task1%20/contactdetailes.html)
+
+CSS:
+[CSS](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Source/Task1%20/styles.css)
 
 **TASK2 :CSS**
 
@@ -39,6 +46,11 @@ _Result_
 ![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Documentation/sixth.png)
 
 **Code Link:**
+HTML:
+[HTML](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Source/Task2/index.html)
+CSS:
+[CSS](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Source/Task2/style.css)
+
 
 
 
@@ -56,3 +68,7 @@ _code snippet_
 _Result_
 
 ![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Documentation/Eigth.png)
+
+**Code link**
+HTML:
+[HTMl](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Source/Task3/index.html)
