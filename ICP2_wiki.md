@@ -23,8 +23,7 @@ _Web page_
 
 HTML : 
 **https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Source/Task1%20/index.html**
-**https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Source/Task1%20/contactdetailes.html**
-**https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Source/Task1%20/forms.html**
+
 
 CSS:
 **https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Source/Task1%20/styles.css**
