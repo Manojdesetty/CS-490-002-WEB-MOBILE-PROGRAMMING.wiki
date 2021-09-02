@@ -1,6 +1,6 @@
 **WEB ICP 2 WIKI **
 This ICP is about HTML, CSS and is divided into 3 tasks.
-
+****
 **TASK1 :HTML TASK** 
 * In this task I created an HTML document that has paragraphs, headings, ordered and unordered list .
 * It also contains various div and span elements.
@@ -16,6 +16,7 @@ _Code snippet_
 _Web page_
 
 ![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Documentation/second.png)
+****
 
 ![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Documentation/Third.png)
 
@@ -27,7 +28,7 @@ HTML :
 
 CSS:
 **https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Source/Task1%20/styles.css**
-
+****
 **TASK2 :CSS**
 
 * In this task I added a notification icon and user picture to the navigation bar for the given google page .
@@ -55,7 +56,7 @@ CSS:
 **https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP2/Source/Task2/style.css**
 
 
-
+****
 
 
 **TASK3:Cube shaped color grid**
