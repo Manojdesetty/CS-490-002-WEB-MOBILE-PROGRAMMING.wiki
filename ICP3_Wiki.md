@@ -18,6 +18,10 @@ Here i have created a UI having these game rules using html , css and javascript
 
 ![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP3/Documentation/image_4.png)
 
+## Html_code_link:**https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP3/Source/index.html**
+## CSS_code_link:**https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP3/Source/styles.css**
+## JS_code_link:**https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP3/Source/javascript.js**
+
 
 ## Html Code Snippet
 
@@ -48,6 +52,9 @@ Following is the output after making modification in the code and this is view i
 Following is the Output when Browser is minimised : 
 
 ![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP3/Documentation/image_11.png)
+
+## Html_code_link:**https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP3/Source/task2/index.html**
+## CSS_code_link:**https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP3/Source/task2/style.css**
 
 ## Html Code Snippets 
 
