@@ -1,7 +1,7 @@
 
 This ICP is about object-oriented JavaScript along with jQuery. 
 
-## Video Link (Explanation of this ICP4): 
+## Video Link (Explanation of this ICP4): https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b921769d-1a70-4107-819d-ada8012076c2
 ****
 ## TASK_1 : Hover Image 
 
