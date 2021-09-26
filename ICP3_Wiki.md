@@ -2,6 +2,8 @@
 This ICP is about Bootsrap , fundamentals of RWD and Javascript
 
 ## Video Link (Explanation of this ICP3): **https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a83e2995-69db-4c12-9fe2-ada2009bfa13**
+
+## Github Classroom Link: **https://github.com/UMKC-APL-WebMobileProgramming/ICP3-Manojdesetty**
 ****
 ## TASK_1 :To Build Rock-paper-Scissors using Javascript
 
