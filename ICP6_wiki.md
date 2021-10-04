@@ -1,6 +1,6 @@
-Github Link:https://github.com/UMKC-APL-WebMobileProgramming/ICP6-Manojdesetty
+Github Link:**https://github.com/UMKC-APL-WebMobileProgramming/ICP6-Manojdesetty**
 
-Video Link:
+Video Link:**https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=60e63fcc-eea1-419f-bbca-adb70087122b**
 
 Wiki Link: **https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/wiki/ICP6_wiki**
 
