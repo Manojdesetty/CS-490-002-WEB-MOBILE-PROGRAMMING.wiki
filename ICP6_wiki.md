@@ -2,7 +2,7 @@ Github Link:
 
 Video Link: 
 
-Wiki Link: [WIKI PAGE](https://github.com/ravi4080/WEB-PROGRAMMING/wiki/WIKI-PAGE-FOR-ICP-06)
+Wiki Link: **https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/wiki/ICP6_wiki**
 
 ***
 
@@ -18,6 +18,7 @@ This ICP is an introduction to routers, services, HTTP, and RESTful APIs in Angu
   Use the client id and client secret for the API request that you make.
   
   The below screenshot displays my id and secret key after creating the account.
+
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP6-Manojdesetty/blob/main/Documentation/image1.png)
 
 
@@ -63,6 +64,7 @@ Code: <br>
 ## Html Code snippet:
 
 Some of the Changes made in html code for the UI:
+
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP6-Manojdesetty/blob/main/Documentation/image4.png)
 
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP6-Manojdesetty/blob/main/Documentation/image5.png)
@@ -71,6 +73,7 @@ Some of the Changes made in html code for the UI:
 ## Typescript code snippet:
 
  Changes made in Search recipe component
+
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP6-Manojdesetty/blob/main/Documentation/image6.png)
 
 The code part that is required to bridge API calls from the separate APIs is included into the two if statements below.
@@ -80,7 +83,7 @@ The code part that is required to bridge API calls from the separate APIs is inc
 
 
 
-**Output:**
+## Output:
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP6-Manojdesetty/blob/main/Documentation/image8.png)
 
 **Output displayed when both location and recipe are given as input.**<br><br>
