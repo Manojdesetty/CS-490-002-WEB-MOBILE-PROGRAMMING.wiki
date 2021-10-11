@@ -1,6 +1,6 @@
 Github Link: [PRIVATE REPO](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-Manojdesetty)
 
-Video Link: [VIDEO]()
+Video Link: [VIDEO](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=bb8f6e27-5473-45e5-84cb-adbe008e648b)
 
 Wiki Link: [WIKI FOR ICP-07](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/wiki/ICP7_wiki)
 
