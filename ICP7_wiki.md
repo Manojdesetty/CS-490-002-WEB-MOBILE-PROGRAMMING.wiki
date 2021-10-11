@@ -1,8 +1,8 @@
-Github Link: [PRIVATE REPO]()
+Github Link: [PRIVATE REPO](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-Manojdesetty)
 
 Video Link: [VIDEO]()
 
-Wiki Link: [WIKI FOR ICP-07]()
+Wiki Link: [WIKI FOR ICP-07](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/wiki/ICP7_wiki)
 
 ### Topic: MEAN Stack
 In this ICP, there is a task that we have to add two functionalities DELETE and UPDATE functions in the Library Management System.
