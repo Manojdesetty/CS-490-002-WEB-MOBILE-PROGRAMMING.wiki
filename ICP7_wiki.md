@@ -51,5 +51,6 @@ This component enables the user to delete a book from the database. This deletio
 
 ### UI CHANGES
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-Manojdesetty/blob/main/Documentation/imGW14.png)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-Manojdesetty/blob/main/Documentation/Image15.png)
 ***
 # THE END
