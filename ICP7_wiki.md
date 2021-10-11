@@ -47,9 +47,9 @@ Once saving a book into the database, the user is able to edit the details of th
 ### book-details component
 This component enables the user to delete a book from the database. This deletion is done with the unique id matching in the datbse and user required record.<br><br>
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-Manojdesetty/blob/main/Documentation/image12.png)<br><br>
-https://github.com/UMKC-APL-WebMobileProgramming/ICP7-Manojdesetty/blob/main/Documentation/image13.png
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-Manojdesetty/blob/main/Documentation/image13.png)
 
 ### UI CHANGES
-https://github.com/UMKC-APL-WebMobileProgramming/ICP7-Manojdesetty/blob/main/Documentation/imGW14.png
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-Manojdesetty/blob/main/Documentation/imGW14.png)
 ***
 # THE END
