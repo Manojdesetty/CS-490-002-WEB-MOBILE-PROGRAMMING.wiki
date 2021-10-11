@@ -1,3 +1,17 @@
+# ICP 7
+***
+## ICP Group 32
+## Name : Manoj Desetty
+## Email : mdkmy@umsystem.edu
+
+# My partner 
+****
+## Partner Name : Ravi Krishna Teja Dachepalli
+## Partner Email: rdbgm@umsystem.edu
+## Partner Repository:https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ravi4080
+
+# My Report ,Source code and video links :
+***
 Github Link: [PRIVATE REPO](https://github.com/UMKC-APL-WebMobileProgramming/ICP7-Manojdesetty)
 
 Video Link: [VIDEO](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=bb8f6e27-5473-45e5-84cb-adbe008e648b)
