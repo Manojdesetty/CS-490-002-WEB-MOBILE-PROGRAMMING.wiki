@@ -18,7 +18,7 @@
 
 * Video Link: [VIDEO](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=fb3a1062-6577-4565-80ef-adcc0067a1b8)
 
-* Wiki Link: 
+* Wiki Link: [wiki link](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/wiki/icp_wiki8)
 <br>
 <br>
 
