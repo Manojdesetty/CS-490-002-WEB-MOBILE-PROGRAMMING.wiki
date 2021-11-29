@@ -13,9 +13,9 @@
 
 ## My Report ,Source code and video links :
 
-* Github Link: ****
+* Github Link: 
 
-* Video Link: **https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=4c3a26a5-5a3d-416d-b17b-adef007c789b **
+* Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=4c3a26a5-5a3d-416d-b17b-adef007c789b 
 
 * Wiki Link: 
 
