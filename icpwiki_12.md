@@ -13,7 +13,7 @@
 
 ## My Report ,Source code and video links :
 
-* Github Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP12-Manojdesetty/tree/main/Mobile_ICP12
+* GitHub Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP12-Manojdesetty/tree/main/Mobile_ICP12
 
 * Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=4c3a26a5-5a3d-416d-b17b-adef007c789b 
 
@@ -21,10 +21,10 @@
 
 ****
 
-In this ICP , we are working with SQLite and Firebase , and adding some functionalities like deleting , updating details and logout . 
+In this ICP, we are working with SQLite and Firebase, and adding some functionalities like deleting , updating details and logout . 
 
-Here we are implementing the  Employer and Employee portals using SQlite as backend.
-All the individual code like Employer code base and Db save functoinality are shown in the below screents without application end results outpust.
+Here we are implementing the  Employer and Employee portals using SQLite as backend.
+All the individual code like Employer code base and Db save functionality are shown in the below screens without application end results outputs.
 ****
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/one.png)
 
