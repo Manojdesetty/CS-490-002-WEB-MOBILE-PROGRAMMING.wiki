@@ -9,7 +9,7 @@
 
 * Partner Name : Ravi Krishna Teja Dachepalli
 * Partner Email: rdbgm@umsystem.edu
-* Partner Repository: 
+
 
 ## My Report ,Source code and video links :
 
