@@ -39,11 +39,7 @@ The following code snippet is related to EmployerActivity.java where we save, re
 The following code snippet is related to EmployeeActivity.java where we save, read, delete and update the employee information.
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/three.png)<br><br>
 
-![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/four.png) 
 
-![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/five.png)
-
-![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/six.png)<br><br>
 The following image displays the Employer Information screen where we can search or save the details of the employer.
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/seven.png)<br><br>
 The following image displays the Employer Information screen where we can search or save the details of the employer.
