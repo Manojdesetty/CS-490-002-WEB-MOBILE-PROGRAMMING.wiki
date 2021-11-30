@@ -26,10 +26,11 @@ In this ICP, we are working with SQLite and Firebase, and adding some functional
 Here we are implementing the  Employer and Employee portals using SQLite as backend.
 All the individual code like Employer code base and Db save functionality are shown in the below screens without application end results outputs.
 ****
+The following code snippet is related to EmployerActivity.java where we save, read, delete and update the employer information.
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/one.png)
-
+The following code snippet is related to EmployerActivity.java where we save, read, delete and update the employer information.
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/two.png)
-
+The following code snippet is related to EmployeeActivity.java where we save, read, delete and update the employee information.
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/three.png)
 
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/four.png) 
@@ -37,13 +38,13 @@ All the individual code like Employer code base and Db save functionality are sh
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/five.png)
 
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/six.png)
-
+The following image displays the Employer Information screen where we can search or save the details of the employer.
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/seven.png)
-
+The following image displays the Employer Information screen where we can search or save the details of the employer.
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/Eight.png)
-
+The following image displays the Employer Information screen where we can search or save the details of the employer.
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/nine.png)
-
+The following image displays the Employer Activity and Employee Activity screen.
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/ten.png)
 
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/eleven.png)
