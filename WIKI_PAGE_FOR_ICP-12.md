@@ -52,7 +52,7 @@ The following code snippet is related to Login page where a dummy authentication
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/eleven.png)<br><br>
 The following code snippet is related to Login page where authentication is done through email / password and actual login will be performed only when the details are correct.
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/twele.png)<br><br>
-The following code snippet is related to Login page where it displays the isEmailValid(), isPasswordValid(), redirectToSignUpPage(), redirectToPasswordPage() functions. These functions helps to authenticate the user.
+The following code snippet is related to Login page where it displays the **isEmailValid(), isPasswordValid(), redirectToSignUpPage(), redirectToPasswordPage()** functions. These functions helps to authenticate the user.
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/thirteen.png)<br><br>
 
 **Firebase**
