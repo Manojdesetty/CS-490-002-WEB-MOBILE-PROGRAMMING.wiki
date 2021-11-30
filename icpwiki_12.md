@@ -20,18 +20,12 @@
 * Wiki Link: https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/wiki/icpwiki_12
 
 ****
-### Developing food ordering applications for Android
-<br>
-Following URL works as guide for installing Android Studio <br>
-Install Android Studio [Android Studio](**https://developer.android.com/studio/index.html**)
-<br>
-
 
 In this ICP , we are working with SQLite and Firebase , and adding some functionalities like deleting , updating details and logout . 
 
 Here we are implementing the  Employer and Employee portals using SQlite as backend.
 All the individual code like Employer code base and Db save functoinality are shown in the below screents without application end results outpust.
-
+****
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/one.png)
 
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/two.png)
