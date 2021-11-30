@@ -26,6 +26,12 @@ In this ICP, we are working with SQLite and Firebase, and adding some functional
 Here we are implementing the  Employer and Employee portals using SQLite as backend.
 All the individual code like Employer code base and Db save functionality are shown in the below screens without application end results outputs.
 ****
+
+**SQLite**<br>
+Add the following functionality to the app:
+
+* deleting employee or employer details
+* Updating employee details
 The following code snippet is related to EmployerActivity.java where we save, read, delete and update the employer information.
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/one.png)<br><br>
 The following code snippet is related to EmployerActivity.java where we save, read, delete and update the employer information.
@@ -46,24 +52,38 @@ The following image displays the Employer Information screen where we can search
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/nine.png)<br><br>
 The following image displays the Employer Activity and Employee Activity screen.
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/ten.png)<br><br>
+The following code snippet is related to Login page where a dummy authentication user data is given and it is removed after connecting to real-time database.
+![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/eleven.png)<br><br>
+The following code snippet is related to Login page where authentication is done through email / password and actual login will be performed only when the details are correct.
+![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/twele.png)<br><br>
+The following code snippet is related to Login page where it displays the isEmailValid(), isPasswordValid(), redirectToSignUpPage(), redirectToPasswordPage() functions. These functions helps to authenticate the user.
+![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/thirteen.png)<br><br>
 
-![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/eleven.png)
+**Firebase**
+Open the use case 'Firebase' provided in source code and understand how the control flows from source code to UI
+Add the following functionalities to the app:
+* Log out
+* Delete feature<br>
+Sign up to Firebase account using Gmail and create an project for using the database.
+* Sign up using the details
+* Sign in using the registered details
+* Update the details
+* The details will be saved to the firebase database
+* The user can logout using logout button
+* Account can also be deleted by clicking on delete Account button<br>
 
-![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/twele.png)
+SignIn and SignUp page
+![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/14.png)<br><br>
+Registration Form
+![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/15.png)<br><br>
+Registration Form
+![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/16.png)<br><br>
 
-![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/thirteen.png)
+![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/17.png)<br><br>
+SignIn / LogIn form
+![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/18.png)<br><br>
 
-![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/14.png)
+![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/19.png)<br><br>
 
-![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/15.png)
 
-![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/16.png)
-
-![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/17.png)
-
-![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/18.png)
-
-![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/19.png)
-
-![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/20.png)
 
