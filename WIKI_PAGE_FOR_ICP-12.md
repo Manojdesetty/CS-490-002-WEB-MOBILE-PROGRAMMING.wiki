@@ -78,11 +78,11 @@ Registration Form
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/15.png)<br><br>
 Registration Form
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/16.png)<br><br>
-
+SignIn / Login form
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/17.png)<br><br>
-SignIn / LogIn form
+SignIn / Login form after connecting to real-time database
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/18.png)<br><br>
-
+Sign In after adding random name to the database.
 ![](https://github.com/Manojdesetty/ICP_12/blob/main/documents/19.png)<br><br>
 
 
