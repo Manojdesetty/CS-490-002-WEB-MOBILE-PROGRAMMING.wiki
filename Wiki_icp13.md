@@ -15,7 +15,7 @@
 
 * GitHub Link: 
 
-* Video Link:  
+* Video Link:  https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c3f02765-1521-4492-ae49-adf50027bb0e
 
 * Wiki Link: 
 
