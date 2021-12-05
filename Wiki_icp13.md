@@ -23,7 +23,7 @@
 
 ## Objective : Understanding the Speech to Text and Text to Speech Application.
 
-##Source Code : 
+## Source Code : 
 
 The source code for the application is shown below, where I utilized the source code for the speech-to-text use case and made the necessary changes to finish the application. It has all of the necessary features. When the app is launched, the onInIt function displays hello, while the startvoiceinput function displays the Google Speech-to-text prompt and begins recognizing the voice, and the last function is to display the text on the screen.
 
@@ -44,7 +44,7 @@ The source code for the application is shown below, where I utilized the source 
 ![](https://github.com/Manojdesetty/ICP13/blob/main/manojscrnts/Screen%20Shot%202021-12-05%20at%2010.52.09%20AM.png)
 
 
-##Approach : 
+## Approach : 
 * Using the layout given in the second use case speech to text
 * As soon as the app opens it should say hello
 * Then the user clicks on the mic button to say hello
@@ -52,7 +52,7 @@ The source code for the application is shown below, where I utilized the source 
 * Then the user clicks on the mic button to say, “My name is” + name
 * Extract the name of the user and then save it as editor level.
 
-##Output : 
+## Output : 
 
 * This is the Landing page of the application where assistant says hello and User can also say  Hello .
 
