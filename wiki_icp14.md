@@ -53,6 +53,7 @@ Following image displays the event created by the use with description of the ev
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/6.png)
 
 ## Generating Signed APK for Source Code : 
+Following images displays the steps to generate Signed APK for the source code.<br><br>
 
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/7.png)
 
@@ -66,7 +67,7 @@ Following image displays the event created by the use with description of the ev
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/10.png)
 
 ## APK Release : 
-
+Following image displays the APK release and related files in the file finder.<br><br>
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/11.png)
 
 
