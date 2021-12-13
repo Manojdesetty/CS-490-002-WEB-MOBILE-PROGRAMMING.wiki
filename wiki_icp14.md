@@ -26,23 +26,30 @@ Display current date,and when the user clicks on any date,then the date should b
 Create a calendar event
 Generate signed APK for the source code
 
-![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/1.png)
+## Source Code :  
+ Adding required code for the generating calendar view for the application
 
+![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/1.png)
 
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/2.png)
 
+## Calendar View : 
 
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/3.png)
 
+## Displaying Dates when user clicks : 
 
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/4.png)
 
+## Creating Event : 
 
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/5.png)
 
+## Displaying Created Event in the Calendar list : 
 
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/6.png)
 
+## Generating Signed APK for Source Code : 
 
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/7.png)
 
@@ -55,6 +62,7 @@ Generate signed APK for the source code
 
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/10.png)
 
+## APK Release : 
 
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/11.png)
 
