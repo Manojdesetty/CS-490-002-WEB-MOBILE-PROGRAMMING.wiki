@@ -26,26 +26,26 @@
 * Create a calendar event<br>
 * Generate signed APK for the source code<br>
 
-##Code Snippets :  
- Following is the code snippet that helps to generate calendar view for the application. This MainActivity.java consists instances of CalendarView class and with help of that instance we manipulate the month, day, year and when the user clicks on any date, then the events related to that date will be displayed including the information like location, time, repeat or not repeat etc., <br> 
+## Code Snippets :  
+ Following is the code snippet that helps to generate calendar view for the application. This MainActivity.java consists instances of CalendarView class and with help of that instance we manipulate the month, day, year and when the user clicks on any date, then the events related to that date will be displayed including the information like location, time, repeat or not repeat etc., <br> <br>
 
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/1.png)<br>
 
-Following is the code snippet that helps us to create notifications and events. We use instance of Intent class and builder instance from NotificationCompat.Builder class to complete this activity.
+Following is the code snippet that helps us to create notifications and events. We use instance of Intent class and builder instance from NotificationCompat.Builder class to complete this activity.<br><br>
 
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/2.png)<br>
 
 ## Calendar View :
 
-Following image displays the calendar view of the application with the current date. 
-![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/3.png)<br>
+Following image displays the calendar view of the application with the current date. <br><br>
+![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/3.png)<br><br>
 
 ## Displaying Dates when user clicks : 
-Following image displays the calendar view of the application and user can click on any date to create custom events. 
-![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/4.png)<br>
+Following image displays the calendar view of the application and user can click on any date to create custom events. <br><br>
+![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/4.png)<br><br>
 
 ## Creating Event : 
-Following image displays the screen creating an event. This screen contains all the information related to the event and user has chance to edit them. optional information too.
+Following image displays the screen creating an event. This screen contains all the information related to the event and user has chance to edit them. optional information too.<br><br>
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/5.png)<br>
 
 ## Displaying Created Event in the Calendar list : 
