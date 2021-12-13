@@ -49,7 +49,7 @@ Following image displays the screen creating an event. This screen contains all 
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/5.png)<br>
 
 ## Displaying Created Event in the Calendar list : 
-
+Following image displays the event created by the use with description of the event. When user clicks on that particular event, they can look into the whole information they have saved.<br><br>
 ![](https://github.com/Manojdesetty/ipc14/blob/main/scrnts/6.png)
 
 ## Generating Signed APK for Source Code : 
