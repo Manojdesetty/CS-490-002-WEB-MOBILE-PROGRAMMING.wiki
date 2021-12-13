@@ -19,12 +19,12 @@
 * Wiki Link: https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/wiki/wiki_icp14
 ****
 
-Ojective of the ICP : 
+Objective of the ICP : 
 
-Add calendar view to one of the Activities in existing projects
-Display current date,and when the user clicks on any date,then the date should be displayed as shown in the image
-Create a calendar event
-Generate signed APK for the source code
+Add calendar view to one of the Activities in existing projects<br>
+Display current date, and when the user clicks on any date, then the date should be displayed as shown in the image<br>
+Create a calendar event<br>
+Generate signed APK for the source code<br>
 
 ## Source Code :  
  Adding required code for the generating calendar view for the application
